@@ -1,0 +1,43 @@
+<section id="apartments">
+
+  <div class="container">
+
+    <h2>Our Apartments</h2>
+
+    <div class="grid">
+
+      <div class="card" *ngFor="let apartment of apartments">
+
+        <!-- IMAGE SLIDER -->
+
+        <swiper-container class="apartment-slider" slides-per-view="1" loop="true" navigation="true" pagination="true">
+
+          <swiper-slide *ngFor="let img of apartment.images">
+
+            <img [src]="img">
+
+          </swiper-slide>
+
+        </swiper-container>
+
+        <div class="content">
+
+          <h3>{{apartment.name}}</h3>
+
+          <p>{{apartment.description}}</p>
+
+          <ul>
+            <li *ngFor="let feature of apartment.features">
+              ✓ {{feature}}
+            </li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

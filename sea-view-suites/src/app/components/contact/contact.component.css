@@ -1,0 +1,27 @@
+.contact-box{
+
+    background:white;
+    padding:30px;
+    
+    max-width:500px;
+    margin:auto;
+    
+    border-radius:12px;
+    
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    
+    }
+    
+    .contact-box p{
+    
+    margin-bottom:10px;
+    
+    }
+    
+    @media(max-width:600px){
+    
+    .contact-box{
+    padding:25px;
+    }
+    
+    }

@@ -1,0 +1,45 @@
+.reviews-grid{
+
+    display:grid;
+    
+    grid-template-columns:repeat(3,1fr);
+    
+    gap:25px;
+    
+    max-width:900px;
+    
+    margin:auto;
+    
+    }
+    
+    .review-card{
+    
+    background:white;
+    
+    padding:25px;
+    
+    border-radius:12px;
+    
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    
+    }
+    
+    .review-card span{
+    
+    display:block;
+    
+    margin-top:10px;
+    
+    font-size:14px;
+    
+    color:#666;
+    
+    }
+    
+    @media(max-width:800px){
+    
+    .reviews-grid{
+    grid-template-columns:1fr;
+    }
+    
+    }
